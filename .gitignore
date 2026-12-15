@@ -1,0 +1,14 @@
+# build output
+build/
+dist/
+# signing keys
+*.keystore
+*.jks
+# never commit game files or saves
+Rune Factory 3 Special/
+*.exe
+*.dll
+*.bundle
+*.sav
+run/
+__pycache__/
