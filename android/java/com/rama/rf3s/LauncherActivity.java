@@ -34,8 +34,6 @@ public final class LauncherActivity extends Activity {
         {"GameAssembly.dll", "f382a8d18cfdb139858a0bf082f565d4d7b4d0e5aa9c1b851f3da1f64c995905"},
         {PLUG + "SanDLL.dll", "c0ba263dba9ca34710f54070961bf5eb43adfed194001aad47e112ae1f45caf1"},
     };
-    /** Valve's own file. A copy with another one is not the game as Steam installs it */
-    private static final String STEAM = "4df999c0c8cb12589f0864d52be5d4c775577aeb27fee28b49b188f9ba083eea";
     private Settings set;
     private TextView status, gameCheck, saveCheck;
     private Button start, touch, second, cheats;
@@ -202,11 +200,9 @@ public final class LauncherActivity extends Activity {
             long[] n = new long[2];
             measure(new File(path), n);
             String bad = known;
-            boolean steam = STEAM.equals(sum(new File(path, PLUG + "steam_api64.dll")));
             runOnUiThread(() -> {
                 busy.dismiss();
                 if (isFinishing()) return;
-                if (!steam) { say("This is not the game as Steam installs it: steam_api64.dll was changed. Copy the folder again from your own Steam installation."); return; }
                 String m = "Folder: " + path + "\n\nSize: " + String.format(Locale.US, "%.1f GB in %,d files", n[1] / 1073741824.0, n[0]) + "\nProgram files: "
                     + (bad.isEmpty() ? "the tested Steam version \u2714" : "not the tested version (" + bad + "). An update or a changed copy may not work.") + "\n\nUse this folder? The game is only read from it, nothing in it is changed.";
                 new AlertDialog.Builder(this).setTitle(bad.isEmpty() ? "Rune Factory 3 Special found" : "Different version found").setMessage(m)

@@ -1,6 +1,5 @@
 // Offline stand-in for steam_api64.dll. The game talks to nobody: no other games, no achievements, no cloud files.
-// The start screen accepts only a game folder with Valve's unmodified steam_api64.dll. DLC counts as owned only when its own file is in that
-// folder: Steam puts it there for an account that has the DLC, and for no other.
+// DLC counts as owned only when its own file is in the game folder: Steam puts it there for an account that has the DLC, and for no other.
 #include "rt.h"
 #include <atomic>
 #include <cstdio>

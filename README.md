@@ -89,8 +89,6 @@ There are two ways to turn cheats on:
 2. In Steam, right-click the game, then choose **Manage → Browse local files**.
 3. Copy the whole `Rune Factory 3 Special` folder to your device's storage or memory card. The folder must contain `Rune Factory 3 Special.exe`, `GameAssembly.dll`, `UnityPlayer.dll` and the `Rune Factory 3 Special_Data` folder.
 
-Use the folder exactly as Steam installs it. The app does not accept a copy with a changed `steam_api64.dll`.
-
 ### 2. Install the app and choose the folder
 
 1. Download the APK from the [latest release](https://github.com/aziib/runefactory3special-androidport/releases/latest) and install it. Android may ask you to allow installing from this source.
